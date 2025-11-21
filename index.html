@@ -1,0 +1,67 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Мой первый интернет магазин</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="logo">Shop</div>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="cart.html">Корзина <span id="cart-count-header">(0)</span></a>
+    </nav>
+</header>
+
+
+<main>
+    <h2 class="page-title">Товары</h2>
+    <div id="products" class="products"></div>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Корзина — Мой магазин</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="logo">Shop</div>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="cart.html">Корзина</a>
+    </nav>
+</header>
+
+
+<main>
+    <h2 class="page-title">Корзина</h2>
+
+
+    <div class="cart-wrapper">
+        <div id="cart-items" class="cart-items"></div>
+
+
+        <aside class="cart-summary">
+            <h3>Итог</h3>
+            <p>Товаров: <span id="summary-count">0</span></p>
+            <p>Сумма: <span id="summary-total">0</span> сом</p>
+            <button id="buy-btn" class="btn">Купить</button>
+        </aside>
+    </div>
+</main>
+
+</body>
+<script src="srcipt.js"></script>
+</html>
